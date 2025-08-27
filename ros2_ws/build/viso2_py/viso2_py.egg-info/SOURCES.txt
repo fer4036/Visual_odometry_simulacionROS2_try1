@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+resource/viso2_py
+viso2_py/__init__.py
+viso2_py/visual_odometry.py
+viso2_py.egg-info/PKG-INFO
+viso2_py.egg-info/SOURCES.txt
+viso2_py.egg-info/dependency_links.txt
+viso2_py.egg-info/entry_points.txt
+viso2_py.egg-info/requires.txt
+viso2_py.egg-info/top_level.txt
+viso2_py.egg-info/zip-safe

@@ -1,0 +1,3 @@
+[console_scripts]
+visual_odometry = viso2_py.visual_odometry:main
+

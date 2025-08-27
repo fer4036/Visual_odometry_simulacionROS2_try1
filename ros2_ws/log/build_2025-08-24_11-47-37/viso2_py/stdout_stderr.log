@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating viso2_py.egg-info
+writing viso2_py.egg-info/PKG-INFO
+writing dependency_links to viso2_py.egg-info/dependency_links.txt
+writing entry points to viso2_py.egg-info/entry_points.txt
+writing requirements to viso2_py.egg-info/requires.txt
+writing top-level names to viso2_py.egg-info/top_level.txt
+writing manifest file 'viso2_py.egg-info/SOURCES.txt'
+reading manifest file 'viso2_py.egg-info/SOURCES.txt'
+writing manifest file 'viso2_py.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/fernanda/ros2_ws/install/viso2_py/lib/python3.10/site-packages/viso2-py.egg-link (link to .)
+Installing visual_odometry script to /home/fernanda/ros2_ws/install/viso2_py/lib/viso2_py
+
+Installed /home/fernanda/ros2_ws/build/viso2_py
+running symlink_data
+creating /home/fernanda/ros2_ws/install/viso2_py/share
+creating /home/fernanda/ros2_ws/install/viso2_py/share/ament_index
+creating /home/fernanda/ros2_ws/install/viso2_py/share/ament_index/resource_index
+creating /home/fernanda/ros2_ws/install/viso2_py/share/ament_index/resource_index/packages
+symbolically linking /home/fernanda/ros2_ws/build/viso2_py/resource/viso2_py -> /home/fernanda/ros2_ws/install/viso2_py/share/ament_index/resource_index/packages
+creating /home/fernanda/ros2_ws/install/viso2_py/share/viso2_py
+symbolically linking /home/fernanda/ros2_ws/build/viso2_py/package.xml -> /home/fernanda/ros2_ws/install/viso2_py/share/viso2_py
